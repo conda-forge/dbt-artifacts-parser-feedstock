@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: dbt-artifacts-parser
-  version: "0.15.0"
+  version: "0.16.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: ccfc2d8d92cbd9237213b5e939145b25a01e729c863493a33914db0aa800607d
+  sha256: abd229165421970d06dcf39fbf48bf3f7c35325c88aefb6ae44ba37f4b3659b2
 
 build:
   number: 0
